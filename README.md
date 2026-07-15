@@ -1,6 +1,8 @@
-# Welcome to the Community Hub
+# Welcome to the Community Hub 
 
-Thank you for using our app and taking the time to help improve it!
+Thank you for using Motoavir and taking the time to help improve it! 
+
+If you dont know what this is check out www.motoavir.com or portal.motoavir.com for more detais.
 
 This repository is the central place for our community to report bugs, request new features, share feedback, ask questions, and follow the product's development. While the application's source code is private, we strongly believe in being transparent about the product's direction and giving users a direct channel to influence its future.
 
